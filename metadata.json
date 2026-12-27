@@ -1,0 +1,5 @@
+{
+  "name": "HeliBoard",
+  "description": "Privacy-first customizable virtual keyboard with multilingual layouts, color themes, clipboard history, emoji picker, numpad, D-pad, local suggestions, and browser-native voice input.",
+  "requestFramePermissions": ["microphone"]
+}
